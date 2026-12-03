@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-labelledby="t d" lang="pt-BR">
+<title id="t">Alguém já checou? / Has anyone checked it?</title>
+<desc id="d">Uma janela de busca com resultados e um selo de verificado.</desc>
+<rect width="600" height="750" fill="#F7F8F6"/>
+<rect width="600" height="60" fill="#0F3D2E"/>
+<rect y="60" width="600" height="4" fill="#E8B923"/>
+<text x="44" y="39" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="24" fill="#F7F8F6">Zap<tspan fill="#E8B923">Check</tspan></text>
+<text x="556" y="38" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="17" fill="#E8B923">2 / 3</text>
+
+<circle cx="300" cy="222" r="128" fill="#E6EAE4"/>
+<circle cx="300" cy="222" r="146" fill="none" stroke="#B9C6BC" stroke-width="3" stroke-dasharray="8 11"/>
+<circle cx="96" cy="150" r="12" fill="#D5DDD6"/>
+<circle cx="512" cy="300" r="16" fill="#D5DDD6"/>
+<circle cx="500" cy="128" r="8" fill="#E8B923"/>
+<circle cx="110" cy="318" r="7" fill="#C8372D"/>
+
+
+<!-- search window with results, one confirmed by a check badge -->
+<rect x="158" y="112" width="270" height="214" rx="20" fill="#F7F8F6" stroke="#0F3D2E" stroke-width="6"/>
+<rect x="178" y="132" width="230" height="40" rx="20" fill="#E6EAE4"/>
+<circle cx="200" cy="150" r="8" fill="none" stroke="#0F3D2E" stroke-width="3.5"/>
+<line x1="206" y1="156" x2="213" y2="163" stroke="#0F3D2E" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="224" y="146" width="120" height="8" rx="4" fill="#9FB0A4"/>
+<rect x="352" y="146" width="36" height="8" rx="4" fill="#C3CEC6"/>
+<g>
+<rect x="178" y="190" width="30" height="30" rx="6" fill="#0F3D2E"/>
+<rect x="220" y="193" width="150" height="8" rx="4" fill="#0F3D2E"/>
+<rect x="220" y="208" width="110" height="6" rx="3" fill="#9FB0A4"/>
+<rect x="178" y="236" width="30" height="30" rx="6" fill="#9FB0A4"/>
+<rect x="220" y="239" width="130" height="8" rx="4" fill="#9FB0A4"/>
+<rect x="220" y="254" width="90" height="6" rx="3" fill="#C3CEC6"/>
+<rect x="178" y="282" width="30" height="30" rx="6" fill="#9FB0A4"/>
+<rect x="220" y="285" width="140" height="8" rx="4" fill="#9FB0A4"/>
+<rect x="220" y="300" width="70" height="6" rx="3" fill="#C3CEC6"/>
+</g>
+<circle cx="426" cy="300" r="62" fill="none" stroke="#E8B923" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round"/>
+<circle cx="426" cy="300" r="48" fill="#0F3D2E"/>
+<path d="M403 300 L420 317 L451 283" fill="none" stroke="#F7F8F6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="132" y="84" width="96" height="62" rx="20" fill="#E8B923"/>
+<polygon points="152,144 152,166 174,144" fill="#E8B923"/>
+<path d="M160 114 L174 128 L202 98" fill="none" stroke="#0F3D2E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+<text x="44" y="398" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="42" fill="#0F3D2E">Alguém já checou?</text>
+<text x="44" y="436" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">Copie a frase principal e pesquise num</text>
+<text x="44" y="466" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">checador de fatos ou num jornal. Se só</text>
+<text x="44" y="496" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">aparece em grupos de WhatsApp, desconfie.</text>
+<rect x="44" y="530" width="56" height="5" rx="2.5" fill="#E8B923"/>
+<text x="112" y="536" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.6" fill="#C8372D">IN ENGLISH</text>
+<text x="44" y="568" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="23" fill="#C8372D" lang="en">Has anyone checked it?</text>
+<text x="44" y="595" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2A26" lang="en">Copy the main claim and search a fact-checker or a</text>
+<text x="44" y="618" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2A26" lang="en">news site. If it only shows up in WhatsApp groups,</text>
+<text x="44" y="641" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2A26" lang="en">be wary.</text>
+<rect y="700" width="600" height="50" fill="#0F3D2E"/>
+<rect y="696" width="600" height="4" fill="#E8B923"/>
+<text x="44" y="731" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#F7F8F6">Cheque antes de compartilhar.</text>
+<text x="556" y="731" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="16" fill="#E8B923">zapcheck.ca</text>
+</svg>

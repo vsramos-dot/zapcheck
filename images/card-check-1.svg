@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750" role="img" aria-labelledby="t d" lang="pt-BR">
+<title id="t">Quem está dizendo isso? / Who is saying this?</title>
+<desc id="d">Um celular com um post de uma conta sem identificação, examinado por uma lupa com um ponto de interrogação.</desc>
+<rect width="600" height="750" fill="#F7F8F6"/>
+<rect width="600" height="60" fill="#0F3D2E"/>
+<rect y="60" width="600" height="4" fill="#E8B923"/>
+<text x="44" y="39" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="24" fill="#F7F8F6">Zap<tspan fill="#E8B923">Check</tspan></text>
+<text x="556" y="38" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="17" fill="#E8B923">1 / 3</text>
+
+<circle cx="300" cy="222" r="128" fill="#E6EAE4"/>
+<circle cx="300" cy="222" r="146" fill="none" stroke="#B9C6BC" stroke-width="3" stroke-dasharray="8 11"/>
+<circle cx="96" cy="150" r="12" fill="#D5DDD6"/>
+<circle cx="512" cy="300" r="16" fill="#D5DDD6"/>
+<circle cx="500" cy="128" r="8" fill="#E8B923"/>
+<circle cx="110" cy="318" r="7" fill="#C8372D"/>
+
+
+<!-- phone with a post from an unidentified account, under a magnifying glass -->
+<rect x="228" y="96" width="144" height="250" rx="24" fill="#0F3D2E"/>
+<rect x="240" y="112" width="120" height="218" rx="15" fill="#F7F8F6"/>
+<rect x="280" y="118" width="40" height="6" rx="3" fill="#0F3D2E"/>
+<rect x="250" y="136" width="100" height="78" rx="10" fill="#E6EAE4"/>
+<circle cx="268" cy="155" r="11" fill="#9FB0A4"/>
+<text x="268" y="160.5" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#F7F8F6">?</text>
+<rect x="285" y="149" width="52" height="6" rx="3" fill="#9FB0A4"/>
+<rect x="285" y="160" width="32" height="5" rx="2.5" fill="#C3CEC6"/>
+<rect x="260" y="178" width="80" height="6" rx="3" fill="#9FB0A4"/>
+<rect x="260" y="191" width="64" height="6" rx="3" fill="#9FB0A4"/>
+<rect x="250" y="224" width="100" height="92" rx="10" fill="#F3D9D5"/>
+<circle cx="268" cy="243" r="11" fill="#C8372D"/>
+<rect x="285" y="237" width="52" height="6" rx="3" fill="#C8372D"/>
+<rect x="260" y="264" width="80" height="22" rx="5" fill="#C8372D"/>
+<rect x="260" y="296" width="56" height="6" rx="3" fill="#D9A8A2"/>
+<line x1="408" y1="268" x2="452" y2="312" stroke="#0F3D2E" stroke-width="18" stroke-linecap="round"/>
+<circle cx="372" cy="232" r="50" fill="#F7F8F6" fill-opacity=".92" stroke="#0F3D2E" stroke-width="12"/>
+<path d="M356 218 C356 196 390 196 390 218 C390 232 373 232 373 247" fill="none" stroke="#C8372D" stroke-width="9" stroke-linecap="round"/>
+<circle cx="373" cy="262" r="6" fill="#C8372D"/>
+
+<text x="44" y="398" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="42" fill="#0F3D2E">Quem está dizendo isso?</text>
+<text x="44" y="436" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">Veio de um veículo de imprensa, de uma</text>
+<text x="44" y="466" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">campanha ou de uma conta que você não</text>
+<text x="44" y="496" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">identifica? Se não dá para saber quem</text>
+<text x="44" y="526" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="23" fill="#1F2A26">publicou, não encaminhe.</text>
+<rect x="44" y="560" width="56" height="5" rx="2.5" fill="#E8B923"/>
+<text x="112" y="566" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1.6" fill="#C8372D">IN ENGLISH</text>
+<text x="44" y="598" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="23" fill="#C8372D" lang="en">Who is saying this?</text>
+<text x="44" y="625" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2A26" lang="en">From a news outlet, a campaign, or an account you</text>
+<text x="44" y="648" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2A26" lang="en">can't identify? If you can't tell who posted it,</text>
+<text x="44" y="671" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1F2A26" lang="en">don't forward it.</text>
+<rect y="700" width="600" height="50" fill="#0F3D2E"/>
+<rect y="696" width="600" height="4" fill="#E8B923"/>
+<text x="44" y="731" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#F7F8F6">Cheque antes de compartilhar.</text>
+<text x="556" y="731" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="700" font-size="16" fill="#E8B923">zapcheck.ca</text>
+</svg>
