@@ -275,3 +275,48 @@ p.todo, div.todo { padding: .7rem 1rem; display: block; }
   .main-nav a { padding: .45rem 0; font-size: .98rem; }
   .panel { padding: 1.2rem 1.1rem; }
 }
+
+/* ---------- Polish (design review, Dec 2026) ---------- */
+html { scroll-behavior: smooth; }
+main > section { margin-block: 0 4.5rem; scroll-margin-top: 1.5rem; }
+main > section.panel { margin-block: 0 4.5rem; }
+.panel h2:first-child, .episode h2 { margin-top: 0; }
+
+/* hero: two actions and a one-time entrance */
+.hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.6rem; }
+.btn-ghost { background: transparent; color: var(--forest); box-shadow: inset 0 0 0 2px var(--forest); }
+.btn-ghost:hover { background: var(--forest-soft); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero > div { animation: rise .7s cubic-bezier(.2,.7,.2,1) both; }
+.hero > figure { animation: rise .7s .15s cubic-bezier(.2,.7,.2,1) both; }
+
+/* buttons step on hover and press on click */
+.btn { transition: background-color .2s, transform .15s, box-shadow .2s; }
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(1px); }
+
+/* links: the underline thickens smoothly */
+a { transition: text-decoration-thickness .15s, color .15s; }
+
+/* cards lift on hover */
+.card, .cards figure { transition: transform .2s, box-shadow .2s; }
+.card:hover, .cards figure:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15,61,46,.10); }
+.cards figure img { border-radius: var(--radius); }
+
+/* focus ring on the audio player too */
+audio:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+
+@media (max-width: 480px) {
+  .hero-actions .btn { width: 100%; text-align: center; }
+  main > section, main > section.panel { margin-bottom: 3.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .card:hover, .cards figure:hover, .btn:hover, .btn:active { transform: none; }
+}
+
+/* focus ring: forest on light grounds (gold on snow is only 1.7:1), gold on the dark header and footer */
+:focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; }
+.site-header :focus-visible, .site-footer :focus-visible { outline-color: var(--gold); }
+audio:focus-visible { outline: 3px solid var(--forest); }
